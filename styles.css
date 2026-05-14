@@ -58,6 +58,21 @@ h1 {
   letter-spacing: 0.5px;
 }
 
+/* Founder / Ask credential lines */
+.founder-creds {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cred-line {
+  font-size: clamp(16px, 1.6vw, 22px);
+  font-weight: 700;
+  color: #555;
+  line-height: 1.4;
+}
+
 /* ===== NAV ===== */
 .nav {
   position: fixed;
