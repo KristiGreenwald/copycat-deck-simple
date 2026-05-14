@@ -1,0 +1,101 @@
+/* COPY CAT — SIMPLIFIED PITCH DECK
+   Legible. Simple. Obvious. */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: #fff;
+  font-family: 'Inter', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== SLIDES ===== */
+.deck { width: 100%; height: 100vh; position: relative; }
+
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 12vw;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease;
+}
+
+.slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1 {
+  font-size: clamp(36px, 5.5vw, 72px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  color: #1a1a1a;
+}
+
+.accent { color: #FB651E; }
+
+.sub {
+  font-size: clamp(18px, 2vw, 28px);
+  font-weight: 700;
+  color: #888;
+  margin-top: 24px;
+  line-height: 1.4;
+}
+
+.contact {
+  font-size: 18px;
+  font-weight: 700;
+  color: #FB651E;
+  margin-top: 32px;
+  letter-spacing: 0.5px;
+}
+
+/* ===== NAV ===== */
+.nav {
+  position: fixed;
+  bottom: 28px;
+  right: 36px;
+  z-index: 100;
+}
+
+.nav-counter {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ccc;
+}
+
+.nav-current { color: #1a1a1a; }
+
+/* ===== PROGRESS ===== */
+.progress {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #f0f0f0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #FB651E;
+  transition: width 0.4s ease;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .slide { padding: 48px 32px; }
+  h1 { letter-spacing: -1px; }
+}
+
+@media (max-width: 480px) {
+  .slide { padding: 32px 20px; }
+}
